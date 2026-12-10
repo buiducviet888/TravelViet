@@ -1,0 +1,6 @@
+@TravelViet_HostAddress = http://localhost:5042
+
+GET {{TravelViet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,9 @@
+﻿.vs/
+bin/
+obj/
+*.user
+*.suo
+node_modules/
+travelviet-frontend/dist/
+travelviet-frontend/.env*
+appsettings.Development.json
